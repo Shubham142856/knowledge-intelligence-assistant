@@ -1,0 +1,6 @@
+pypdf>=6.1,<8
+reportlab>=4.2,<5
+onnxruntime>=1.20,<2
+numpy>=1.26,<3
+tokenizers>=0.21,<1
+huggingface-hub>=0.30,<2
