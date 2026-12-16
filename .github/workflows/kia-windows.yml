@@ -1,0 +1,31 @@
+name: KIA Windows PDF launch
+on:
+  push:
+    branches: [codex/kia-pdf-search]
+    paths: ['demo/start_pdf.ps1', '.github/workflows/kia-windows.yml']
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory 'local demo'
+          Copy-Item demo/start_pdf.ps1 'local demo'
+          Set-Location 'local demo'
+          Set-Content -Encoding ASCII questions.txt -Value @('When must I submit my application?', '')
+          cmd /c 'powershell -NoProfile -File start_pdf.ps1 < questions.txt'
+          if ($LASTEXITCODE -ne 0) { throw 'Launch failed' }
+          $env:HF_HUB_OFFLINE = '1'
+          $response = & .\.pdf-env\Scripts\python.exe pdf_search.py --manifest fictional-campus/manifest.json --query 'How expensive are the dorms?'
+          Write-Output $response
+          if ($LASTEXITCODE -ne 0 -or "$response" -notmatch 'notice-2.pdf p.1') { throw 'Offline citation missing' }
