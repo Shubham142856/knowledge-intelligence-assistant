@@ -1,0 +1,32 @@
+name: KIA PDF verification
+on:
+  push:
+    branches: [codex/kia-pdf-search]
+    paths: ['research/pdf*', 'research/test_pdf.py', '.github/workflows/kia-pdf.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r pdf-requirements.txt
+      - run: python pdf_demo.py --benchmark
+        env:
+          HF_HUB_DISABLE_XET: '1'
+      - run: python -m unittest -v test_guarded test_router test_pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: campus-search
+          path: |
+            research/fictional-campus
+            research/benchmark.json
