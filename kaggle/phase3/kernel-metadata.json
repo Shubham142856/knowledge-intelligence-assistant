@@ -1,0 +1,13 @@
+{
+  "id": "shubhamraikwar142/kia-phase-3-paired-retention",
+  "title": "KIA Phase 3 Paired Retention",
+  "code_file": "KIA_Phase3.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
