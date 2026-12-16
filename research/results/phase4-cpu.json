@@ -1,0 +1,1384 @@
+{
+  "runs": [
+    49794916384,
+    49795160631
+  ],
+  "reports": [
+    {
+      "seed": 42,
+      "auxiliary": false,
+      "device": "cpu",
+      "parameters": 2412,
+      "stages": {
+        "single": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            61,
+            69,
+            52,
+            42,
+            52,
+            49,
+            41,
+            39,
+            50,
+            57
+          ]
+        },
+        "binding": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            67,
+            71,
+            55,
+            50,
+            45,
+            45,
+            43,
+            34,
+            46,
+            56
+          ]
+        },
+        "revision": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            51,
+            64,
+            66,
+            51,
+            45,
+            46,
+            48,
+            51,
+            46,
+            44
+          ]
+        }
+      },
+      "tests": {
+        "legacy0": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            9,
+            16,
+            14,
+            9,
+            18,
+            12,
+            11,
+            14,
+            12,
+            13
+          ]
+        },
+        "legacy4": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            7,
+            10,
+            17,
+            17,
+            16,
+            9,
+            16,
+            10,
+            14,
+            12
+          ]
+        },
+        "legacy8": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            10,
+            14,
+            13,
+            8,
+            13,
+            11,
+            16,
+            14,
+            11,
+            18
+          ]
+        },
+        "full": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            58,
+            59,
+            58,
+            46,
+            37,
+            46,
+            43,
+            51,
+            60,
+            54
+          ]
+        },
+        "query": {
+          "pairs": 256,
+          "correct": 132,
+          "both": 27,
+          "changed": 78,
+          "retrieved": 80,
+          "histogram": [
+            58,
+            72,
+            58,
+            54,
+            43,
+            51,
+            58,
+            49,
+            41,
+            28
+          ]
+        },
+        "approval": {
+          "pairs": 256,
+          "correct": 433,
+          "both": 177,
+          "changed": 177,
+          "retrieved": 354,
+          "histogram": [
+            58,
+            58,
+            61,
+            46,
+            36,
+            48,
+            40,
+            57,
+            56,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "auxiliary": true,
+      "device": "cpu",
+      "parameters": 2412,
+      "stages": {
+        "single": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            61,
+            69,
+            52,
+            42,
+            52,
+            49,
+            41,
+            39,
+            50,
+            57
+          ]
+        },
+        "binding": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            67,
+            71,
+            55,
+            50,
+            45,
+            45,
+            43,
+            34,
+            46,
+            56
+          ]
+        },
+        "revision": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            51,
+            64,
+            66,
+            51,
+            45,
+            46,
+            48,
+            51,
+            46,
+            44
+          ]
+        }
+      },
+      "tests": {
+        "legacy0": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            9,
+            16,
+            14,
+            9,
+            18,
+            12,
+            11,
+            14,
+            12,
+            13
+          ]
+        },
+        "legacy4": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            7,
+            10,
+            17,
+            17,
+            16,
+            9,
+            16,
+            10,
+            14,
+            12
+          ]
+        },
+        "legacy8": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            10,
+            14,
+            13,
+            8,
+            13,
+            11,
+            16,
+            14,
+            11,
+            18
+          ]
+        },
+        "full": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            58,
+            59,
+            58,
+            46,
+            37,
+            46,
+            43,
+            51,
+            60,
+            54
+          ]
+        },
+        "query": {
+          "pairs": 256,
+          "correct": 131,
+          "both": 24,
+          "changed": 83,
+          "retrieved": 80,
+          "histogram": [
+            55,
+            68,
+            62,
+            57,
+            44,
+            58,
+            49,
+            45,
+            43,
+            31
+          ]
+        },
+        "approval": {
+          "pairs": 256,
+          "correct": 433,
+          "both": 177,
+          "changed": 177,
+          "retrieved": 354,
+          "histogram": [
+            58,
+            58,
+            61,
+            46,
+            36,
+            48,
+            40,
+            57,
+            56,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "auxiliary": false,
+      "device": "cpu",
+      "parameters": 2412,
+      "stages": {
+        "single": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            61,
+            69,
+            52,
+            42,
+            52,
+            49,
+            41,
+            39,
+            50,
+            57
+          ]
+        },
+        "binding": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            67,
+            71,
+            55,
+            50,
+            45,
+            45,
+            43,
+            34,
+            46,
+            56
+          ]
+        },
+        "revision": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            51,
+            64,
+            66,
+            51,
+            45,
+            46,
+            48,
+            51,
+            46,
+            44
+          ]
+        }
+      },
+      "tests": {
+        "legacy0": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            9,
+            16,
+            14,
+            9,
+            18,
+            12,
+            11,
+            14,
+            12,
+            13
+          ]
+        },
+        "legacy4": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            7,
+            10,
+            17,
+            17,
+            16,
+            9,
+            16,
+            10,
+            14,
+            12
+          ]
+        },
+        "legacy8": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            10,
+            14,
+            13,
+            8,
+            13,
+            11,
+            16,
+            14,
+            11,
+            18
+          ]
+        },
+        "full": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            58,
+            59,
+            58,
+            46,
+            37,
+            46,
+            43,
+            51,
+            60,
+            54
+          ]
+        },
+        "query": {
+          "pairs": 256,
+          "correct": 148,
+          "both": 28,
+          "changed": 95,
+          "retrieved": 80,
+          "histogram": [
+            74,
+            71,
+            62,
+            44,
+            44,
+            31,
+            52,
+            64,
+            35,
+            35
+          ]
+        },
+        "approval": {
+          "pairs": 256,
+          "correct": 433,
+          "both": 177,
+          "changed": 177,
+          "retrieved": 354,
+          "histogram": [
+            58,
+            58,
+            61,
+            46,
+            36,
+            48,
+            40,
+            57,
+            56,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "auxiliary": true,
+      "device": "cpu",
+      "parameters": 2412,
+      "stages": {
+        "single": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            61,
+            69,
+            52,
+            42,
+            52,
+            49,
+            41,
+            39,
+            50,
+            57
+          ]
+        },
+        "binding": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            67,
+            71,
+            55,
+            50,
+            45,
+            45,
+            43,
+            34,
+            46,
+            56
+          ]
+        },
+        "revision": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            51,
+            64,
+            66,
+            51,
+            45,
+            46,
+            48,
+            51,
+            46,
+            44
+          ]
+        }
+      },
+      "tests": {
+        "legacy0": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            9,
+            16,
+            14,
+            9,
+            18,
+            12,
+            11,
+            14,
+            12,
+            13
+          ]
+        },
+        "legacy4": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            7,
+            10,
+            17,
+            17,
+            16,
+            9,
+            16,
+            10,
+            14,
+            12
+          ]
+        },
+        "legacy8": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            10,
+            14,
+            13,
+            8,
+            13,
+            11,
+            16,
+            14,
+            11,
+            18
+          ]
+        },
+        "full": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            58,
+            59,
+            58,
+            46,
+            37,
+            46,
+            43,
+            51,
+            60,
+            54
+          ]
+        },
+        "query": {
+          "pairs": 256,
+          "correct": 148,
+          "both": 27,
+          "changed": 100,
+          "retrieved": 80,
+          "histogram": [
+            81,
+            67,
+            51,
+            46,
+            47,
+            29,
+            49,
+            76,
+            29,
+            37
+          ]
+        },
+        "approval": {
+          "pairs": 256,
+          "correct": 433,
+          "both": 177,
+          "changed": 177,
+          "retrieved": 354,
+          "histogram": [
+            58,
+            58,
+            61,
+            46,
+            36,
+            48,
+            40,
+            57,
+            56,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "auxiliary": false,
+      "device": "cpu",
+      "parameters": 2412,
+      "stages": {
+        "single": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            61,
+            69,
+            52,
+            42,
+            52,
+            49,
+            41,
+            39,
+            50,
+            57
+          ]
+        },
+        "binding": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            67,
+            71,
+            55,
+            50,
+            45,
+            45,
+            43,
+            34,
+            46,
+            56
+          ]
+        },
+        "revision": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            51,
+            64,
+            66,
+            51,
+            45,
+            46,
+            48,
+            51,
+            46,
+            44
+          ]
+        }
+      },
+      "tests": {
+        "legacy0": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            9,
+            16,
+            14,
+            9,
+            18,
+            12,
+            11,
+            14,
+            12,
+            13
+          ]
+        },
+        "legacy4": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            7,
+            10,
+            17,
+            17,
+            16,
+            9,
+            16,
+            10,
+            14,
+            12
+          ]
+        },
+        "legacy8": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            10,
+            14,
+            13,
+            8,
+            13,
+            11,
+            16,
+            14,
+            11,
+            18
+          ]
+        },
+        "full": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            58,
+            59,
+            58,
+            46,
+            37,
+            46,
+            43,
+            51,
+            60,
+            54
+          ]
+        },
+        "query": {
+          "pairs": 256,
+          "correct": 146,
+          "both": 29,
+          "changed": 87,
+          "retrieved": 80,
+          "histogram": [
+            67,
+            74,
+            61,
+            38,
+            39,
+            28,
+            50,
+            63,
+            53,
+            39
+          ]
+        },
+        "approval": {
+          "pairs": 256,
+          "correct": 433,
+          "both": 177,
+          "changed": 177,
+          "retrieved": 354,
+          "histogram": [
+            58,
+            58,
+            61,
+            46,
+            36,
+            48,
+            40,
+            57,
+            56,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "auxiliary": true,
+      "device": "cpu",
+      "parameters": 2412,
+      "stages": {
+        "single": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            61,
+            69,
+            52,
+            42,
+            52,
+            49,
+            41,
+            39,
+            50,
+            57
+          ]
+        },
+        "binding": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            67,
+            71,
+            55,
+            50,
+            45,
+            45,
+            43,
+            34,
+            46,
+            56
+          ]
+        },
+        "revision": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            51,
+            64,
+            66,
+            51,
+            45,
+            46,
+            48,
+            51,
+            46,
+            44
+          ]
+        }
+      },
+      "tests": {
+        "legacy0": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            9,
+            16,
+            14,
+            9,
+            18,
+            12,
+            11,
+            14,
+            12,
+            13
+          ]
+        },
+        "legacy4": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            7,
+            10,
+            17,
+            17,
+            16,
+            9,
+            16,
+            10,
+            14,
+            12
+          ]
+        },
+        "legacy8": {
+          "pairs": 64,
+          "correct": 128,
+          "both": 64,
+          "changed": 64,
+          "retrieved": 128,
+          "histogram": [
+            10,
+            14,
+            13,
+            8,
+            13,
+            11,
+            16,
+            14,
+            11,
+            18
+          ]
+        },
+        "full": {
+          "pairs": 256,
+          "correct": 512,
+          "both": 256,
+          "changed": 256,
+          "retrieved": 512,
+          "histogram": [
+            58,
+            59,
+            58,
+            46,
+            37,
+            46,
+            43,
+            51,
+            60,
+            54
+          ]
+        },
+        "query": {
+          "pairs": 256,
+          "correct": 142,
+          "both": 26,
+          "changed": 87,
+          "retrieved": 80,
+          "histogram": [
+            64,
+            77,
+            61,
+            32,
+            48,
+            23,
+            46,
+            72,
+            52,
+            37
+          ]
+        },
+        "approval": {
+          "pairs": 256,
+          "correct": 433,
+          "both": 177,
+          "changed": 177,
+          "retrieved": 354,
+          "histogram": [
+            58,
+            58,
+            61,
+            46,
+            36,
+            48,
+            40,
+            57,
+            56,
+            52
+          ]
+        }
+      }
+    }
+  ],
+  "stress": [
+    {
+      "seed": 42,
+      "auxiliary": false,
+      "tests": {
+        "2": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "3": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "4": {
+          "n": 256,
+          "correct": 15,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "8": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "16": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "32": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "100": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "auxiliary": true,
+      "tests": {
+        "2": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "3": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "4": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "8": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "16": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "32": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "100": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "auxiliary": false,
+      "tests": {
+        "2": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "3": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "4": {
+          "n": 256,
+          "correct": 2,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "8": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "16": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "32": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "100": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "auxiliary": true,
+      "tests": {
+        "2": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "3": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "4": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "8": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "16": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "32": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "100": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "auxiliary": false,
+      "tests": {
+        "2": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "3": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "4": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "8": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "16": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "32": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "100": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "auxiliary": true,
+      "tests": {
+        "2": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "3": {
+          "n": 256,
+          "correct": 256,
+          "approved_top": 256,
+          "deterministic_correct": 256
+        },
+        "4": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "8": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "16": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "32": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        },
+        "100": {
+          "n": 256,
+          "correct": 0,
+          "approved_top": 0,
+          "deterministic_correct": 256
+        }
+      }
+    }
+  ]
+}
