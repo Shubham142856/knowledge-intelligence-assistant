@@ -1,0 +1,17 @@
+name: KIA evidence boundary
+on:
+  push:
+    branches: [codex/kia-record-recall]
+    paths: ['research/guarded.py', 'research/test_guarded.py', 'research/titans/evidence.py', '.github/workflows/kia-authority.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v test_guarded
+        working-directory: research
