@@ -1,0 +1,334 @@
+{
+  "runs": [
+    49788414908,
+    49788694694
+  ],
+  "neural": [
+    {
+      "config": {
+        "mode": "dual",
+        "seed": 42,
+        "batch": 8,
+        "protocol": "paired-v1"
+      },
+      "steps": 100,
+      "resumed_at": 0,
+      "parameters": 73806,
+      "train_seconds": 16.591674687999998,
+      "peak_train_bytes": null,
+      "device": "cpu",
+      "tests": [
+        {
+          "gap": 0,
+          "pairs": 64,
+          "results": {
+            "mixed": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.372251659631729
+            },
+            "fast": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3699713349342346
+            },
+            "slow": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3722999691963196
+            }
+          }
+        },
+        {
+          "gap": 4,
+          "pairs": 64,
+          "results": {
+            "mixed": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3352408409118652
+            },
+            "fast": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.33700630068779
+            },
+            "slow": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3350126147270203
+            }
+          }
+        },
+        {
+          "gap": 8,
+          "pairs": 64,
+          "results": {
+            "mixed": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3847548067569733
+            },
+            "fast": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3836079239845276
+            },
+            "slow": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3847306072711945
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "mac",
+        "seed": 42,
+        "batch": 8,
+        "protocol": "paired-v1"
+      },
+      "steps": 100,
+      "resumed_at": 0,
+      "parameters": 73611,
+      "train_seconds": 13.673637396999993,
+      "peak_train_bytes": null,
+      "device": "cpu",
+      "tests": [
+        {
+          "gap": 0,
+          "pairs": 64,
+          "results": {
+            "mac": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.37092661857605
+            }
+          }
+        },
+        {
+          "gap": 4,
+          "pairs": 64,
+          "results": {
+            "mac": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3322302103042603
+            }
+          }
+        },
+        {
+          "gap": 8,
+          "pairs": 64,
+          "results": {
+            "mac": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3844959139823914
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "matched",
+        "seed": 42,
+        "batch": 8,
+        "protocol": "paired-v1"
+      },
+      "steps": 100,
+      "resumed_at": 0,
+      "parameters": 73806,
+      "train_seconds": 15.49632236299999,
+      "peak_train_bytes": null,
+      "device": "cpu",
+      "tests": [
+        {
+          "gap": 0,
+          "pairs": 64,
+          "results": {
+            "mixed": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.371636211872101
+            },
+            "fast": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3716315031051636
+            },
+            "slow": {
+              "accuracy": 0.0703125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.371627599000931
+            }
+          }
+        },
+        {
+          "gap": 4,
+          "pairs": 64,
+          "results": {
+            "mixed": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3376330137252808
+            },
+            "fast": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3376486897468567
+            },
+            "slow": {
+              "accuracy": 0.1328125,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3376310765743256
+            }
+          }
+        },
+        {
+          "gap": 8,
+          "pairs": 64,
+          "results": {
+            "mixed": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.386799842119217
+            },
+            "fast": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.386795997619629
+            },
+            "slow": {
+              "accuracy": 0.0625,
+              "both_correct": 0,
+              "prediction_changed": 0,
+              "nll": 2.3868068158626556
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pointer": [
+    {
+      "hidden_approval": false,
+      "weights": [
+        [
+          4.402527332305908,
+          1.4462469816207886,
+          5.742634296417236
+        ]
+      ],
+      "tests": [
+        {
+          "gap": 0,
+          "pairs": 64,
+          "results": {
+            "pointer": {
+              "accuracy": 1,
+              "both_correct": 1,
+              "prediction_changed": 1,
+              "nll": 0.15884428098797798
+            }
+          }
+        },
+        {
+          "gap": 4,
+          "pairs": 64,
+          "results": {
+            "pointer": {
+              "accuracy": 1,
+              "both_correct": 1,
+              "prediction_changed": 1,
+              "nll": 0.16279955953359604
+            }
+          }
+        },
+        {
+          "gap": 8,
+          "pairs": 64,
+          "results": {
+            "pointer": {
+              "accuracy": 1,
+              "both_correct": 1,
+              "prediction_changed": 1,
+              "nll": 0.1618722677230835
+            }
+          }
+        }
+      ]
+    },
+    {
+      "hidden_approval": true,
+      "weights": [
+        [
+          4.393500328063965,
+          -0.845992922782898,
+          0
+        ]
+      ],
+      "tests": [
+        {
+          "gap": 0,
+          "pairs": 64,
+          "results": {
+            "pointer": {
+              "accuracy": 0.546875,
+              "both_correct": 0.546875,
+              "prediction_changed": 0.546875,
+              "nll": 0.8715298622846603
+            }
+          }
+        },
+        {
+          "gap": 4,
+          "pairs": 64,
+          "results": {
+            "pointer": {
+              "accuracy": 0.515625,
+              "both_correct": 0.515625,
+              "prediction_changed": 0.515625,
+              "nll": 0.918604850769043
+            }
+          }
+        },
+        {
+          "gap": 8,
+          "pairs": 64,
+          "results": {
+            "pointer": {
+              "accuracy": 0.546875,
+              "both_correct": 0.546875,
+              "prediction_changed": 0.546875,
+              "nll": 0.9131454229354858
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
