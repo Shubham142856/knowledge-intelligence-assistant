@@ -1,0 +1,20 @@
+name: KIA policy routing
+on:
+  push:
+    branches: [codex/kia-policy-router]
+    paths: ['research/*.py', '.github/workflows/kia-router.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    defaults:
+      run:
+        working-directory: research
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 route_eval.py
+      - run: python3 -m unittest -v test_guarded test_router
