@@ -67,7 +67,7 @@ class Selective(MAC):
         self.policy = nn.Sequential(nn.Linear(self.embed.embedding_dim + 2, 16),
                                     nn.SiLU(), nn.Linear(16, 1))
 
-    def run(self, ids, override=None, intervene=None):
+    def run(self, ids, override=None, intervene=None, explore=None):
         parts = ids.split(self.segment, 1)
         state = self.start(len(ids))
         scores, decisions = [], []
@@ -80,7 +80,11 @@ class Selective(MAC):
             features = torch.cat((self.embed(part).mean(1), torch.stack(change, 1)), 1)
             score = self.policy(features.detach()).squeeze(1)
             prob = score.sigmoid()
-            hard = (score >= 0).float()
+            # Sample only during explicitly requested training exploration.
+            if explore is not None:
+                hard = (explore[:, i] < .1 + .8 * prob).float()
+            else:
+                hard = (score >= 0).float()
             gate = hard + (prob - prob.detach())
             if override is not None:
                 gate = override[:, i]
@@ -97,9 +101,10 @@ class Selective(MAC):
         return self.run(ids)[0]
 
     @torch.no_grad()
-    def utility(self, ids, labels, index):
+    def utility(self, ids, labels, index, plan=None):
         # Training teacher only. Hold every other commit decision fixed.
-        _, _, plan = self.run(ids)
+        if plan is None:
+            _, _, plan = self.run(ids)
         def cost(commit):
             pred = self.run(ids, override=plan, intervene=(index, commit))[0]
             return F.cross_entropy(pred, labels, reduction='none')
