@@ -41,3 +41,11 @@ class Routing(unittest.TestCase):
         r = ask('annual tuition fee', self.scope, self.day, lambda *_: [], 'tuition')
         self.assertEqual(r['decision'],'review')
         self.assertEqual(r['answer'],'')
+
+    def test_mixed_and_menu(self):
+        from router import choices
+        from followup import PANEL
+        self.assertEqual(choices('Is the application fee refundable?'), [])
+        for text, _ in examples(PANEL):
+            self.assertLessEqual(len(choices(text)),2)
+            self.assertFalse(ask(text,self.scope,self.day,self.fail)['citations'])
