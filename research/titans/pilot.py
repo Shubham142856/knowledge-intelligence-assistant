@@ -76,7 +76,8 @@ def score(model, args, gap, seed, device):
     n = args.batch * args.eval_batches
     return dict(gap=gap, n=n, accuracy={k: v/n for k, v in hits.items()},
                 loss={k: v/args.eval_batches for k, v in costs.items()},
-                commit_fraction=sum(commits)/len(commits) if commits else None)
+                commit_fraction=sum(commits)/len(commits) if commits else None,
+                collapsed=bool(commits and (max(commits) == 0 or min(commits) == 1)))
 
 
 def main():
@@ -119,11 +120,13 @@ def main():
         x, y = batch(rng, args.batch, rng.choice([0, 1, 2]), device)
         opt.zero_grad(set_to_none=True)
         if isinstance(model, Selective):
-            pred, scores, _ = model.run(x)
+            generator = torch.Generator().manual_seed(args.seed + step)
+            explore = torch.rand(len(x), x.size(1)//model.segment, generator=generator)
+            pred, scores, plan = model.run(x, explore=explore.to(device))
             loss = F.cross_entropy(pred, y) + .02 * (scores.sigmoid().mean() - .6).square()
             if step % args.teacher_every == 0:
                 i = rng.randrange(scores.size(1))
-                utility = model.utility(x, y, i)
+                utility = model.utility(x, y, i, plan)
                 target = (utility * 100).sigmoid()
                 loss = loss + .1 * F.binary_cross_entropy_with_logits(scores[:, i], target)
         else:
