@@ -1,0 +1,13 @@
+{
+  "id": "shubhamraikwar142/kia-phase-4-record-recall",
+  "title": "KIA Phase 4 Record Recall",
+  "code_file": "KIA_Phase4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
