@@ -15,7 +15,7 @@ def batch(args, corpus, generator, device):
     n, b = args.length, args.batch
     if corpus is not None:
         start = torch.randint(len(corpus) - n, (b, 1), generator=generator)
-        data = corpus[start + torch.arange(n + 1)].to(device)
+        data = corpus[start + torch.arange(n + 1)].to(device=device, dtype=torch.long)
         return data[:, :-1], data[:, 1:]
     # Query one random earlier field after a gap. Answer is one uniform digit.
     data = torch.full((b, n + 1), 32, dtype=torch.long)
