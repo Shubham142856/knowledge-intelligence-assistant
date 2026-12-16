@@ -50,8 +50,23 @@ class Index:
 INDEX = Index(ALIASES)
 
 
+def blocked(text):
+    combined = (re.search('refund|reimburs|money back', text, re.I) and
+                re.search('fee|charge|price|cost|payment|tuition|rent', text, re.I))
+    return not text.strip() or len(text)>500 or SPECIAL.search(text) or combined
+
+
+def choices(text):
+    if blocked(text):
+        return []
+    top = suggest(text, calibrate())
+    if top != 'review':
+        return [top]
+    return [k for k,s in INDEX.rank(text)[:2] if s >= .20]
+
+
 def suggest(text, limits):
-    if not text.strip() or len(text)>500 or SPECIAL.search(text):
+    if blocked(text):
         return 'review'
     (key, first), (_, second) = INDEX.rank(text)[:2]
     if first < limits[0] or first-second < limits[1]:
@@ -81,9 +96,10 @@ def calibrate():
 
 def ask(text, scope, as_of, history, confirmed_key=None):
     """history(scope, key) fetches complete authorized history after confirmation."""
-    key = suggest(text, calibrate())
-    if key == 'review' or key != confirmed_key:
-        return dict(answer='', citations=[], uncertainty=True,
-                    decision='review' if key=='review' else 'confirm',
-                    suggested_key=None if key=='review' else key)
+    options = choices(text)
+    if confirmed_key not in options:
+        return dict(answer='', citations=[], uncertainty=True, choices=options,
+                    decision='review' if not options else 'confirm',
+                    suggested_key=options[0] if len(options)==1 else None)
+    key = confirmed_key
     return guarded_answer(scope, key, as_of, history(scope, key))
