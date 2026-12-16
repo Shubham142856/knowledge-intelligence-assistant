@@ -1,0 +1,372 @@
+{
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "methods": {
+    "lexical": {
+      "n": 32,
+      "top1": 13,
+      "top3": 18,
+      "misses": [
+        [
+          "What will classes cost me annually?",
+          "tuition",
+          []
+        ],
+        [
+          "Tell me the course fee amount",
+          "tuition",
+          [
+            "application"
+          ]
+        ],
+        [
+          "How expensive is one year of study?",
+          "tuition",
+          [
+            "eligibility"
+          ]
+        ],
+        [
+          "What does applying cost?",
+          "application",
+          []
+        ],
+        [
+          "By what date must I apply?",
+          "deadline",
+          [
+            "payment"
+          ]
+        ],
+        [
+          "When does the application window shut?",
+          "deadline",
+          [
+            "application"
+          ]
+        ],
+        [
+          "When is the applicaton deadline?",
+          "deadline",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Are course fees due soon?",
+          "payment",
+          []
+        ],
+        [
+          "Deadline for fee payment?",
+          "payment",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "How expensive are the dorms?",
+          "housing",
+          [
+            "application"
+          ]
+        ],
+        [
+          "What is the hostel fee per year?",
+          "housing",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Can the institute reimburse me if I leave?",
+          "refund",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Will I be refunded if I cancel?",
+          "refund",
+          []
+        ],
+        [
+          "List the admission documents please",
+          "documents",
+          [
+            "application"
+          ]
+        ],
+        [
+          "What paperwork should I bring?",
+          "documents",
+          []
+        ],
+        [
+          "Which certificates must be submitted?",
+          "documents",
+          [
+            "payment"
+          ]
+        ],
+        [
+          "Which files do I need to attach?",
+          "documents",
+          [
+            "eligibility"
+          ]
+        ],
+        [
+          "How high should my grades be?",
+          "eligibility",
+          []
+        ],
+        [
+          "Can you explain admission eligibility?",
+          "eligibility",
+          []
+        ]
+      ]
+    },
+    "semantic": {
+      "n": 32,
+      "top1": 32,
+      "top3": 32,
+      "misses": []
+    },
+    "hybrid": {
+      "n": 32,
+      "top1": 25,
+      "top3": 30,
+      "misses": [
+        [
+          "By what date must I apply?",
+          "deadline",
+          [
+            "payment"
+          ]
+        ],
+        [
+          "When does the application window shut?",
+          "deadline",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Deadline for fee payment?",
+          "payment",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "How expensive are the dorms?",
+          "housing",
+          [
+            "tuition"
+          ]
+        ],
+        [
+          "List the admission documents please",
+          "documents",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Which certificates must be submitted?",
+          "documents",
+          [
+            "payment"
+          ]
+        ],
+        [
+          "Which files do I need to attach?",
+          "documents",
+          [
+            "eligibility"
+          ]
+        ]
+      ]
+    }
+  },
+  "raw_followup": {
+    "lexical": {
+      "n": 24,
+      "top1": 9,
+      "top3": 11,
+      "misses": [
+        [
+          "What do classes cost for a year?",
+          "tuition",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Yearly course price please",
+          "tuition",
+          []
+        ],
+        [
+          "How much is dorm lodging?",
+          "housing",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Tell me about refunds",
+          "refund",
+          []
+        ],
+        [
+          "Can I get my money back if I quit?",
+          "refund",
+          []
+        ],
+        [
+          "Do I meet the marks requirement?",
+          "eligibility",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Academic eligibility rules?",
+          "eligibility",
+          [
+            "documents"
+          ]
+        ],
+        [
+          "Which papers are needed for admission?",
+          "documents",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Document checklist?",
+          "documents",
+          []
+        ],
+        [
+          "What certificates do I upload?",
+          "documents",
+          []
+        ],
+        [
+          "Amount charged to register?",
+          "application",
+          [
+            "eligibility"
+          ]
+        ],
+        [
+          "Fee due date please",
+          "payment",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Final day for paying course fees?",
+          "payment",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "When will applications close?",
+          "deadline",
+          []
+        ],
+        [
+          "Final day to apply?",
+          "deadline",
+          [
+            "eligibility"
+          ]
+        ]
+      ]
+    },
+    "semantic": {
+      "n": 24,
+      "top1": 23,
+      "top3": 24,
+      "misses": [
+        [
+          "Document checklist?",
+          "documents",
+          [
+            "application"
+          ]
+        ]
+      ]
+    },
+    "hybrid": {
+      "n": 24,
+      "top1": 16,
+      "top3": 22,
+      "misses": [
+        [
+          "How much is dorm lodging?",
+          "housing",
+          [
+            "tuition"
+          ]
+        ],
+        [
+          "Do I meet the marks requirement?",
+          "eligibility",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Which papers are needed for admission?",
+          "documents",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Document checklist?",
+          "documents",
+          [
+            "application"
+          ]
+        ],
+        [
+          "Amount charged to register?",
+          "application",
+          [
+            "eligibility"
+          ]
+        ],
+        [
+          "Fee due date please",
+          "payment",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Final day for paying course fees?",
+          "payment",
+          [
+            "deadline"
+          ]
+        ],
+        [
+          "Final day to apply?",
+          "deadline",
+          [
+            "eligibility"
+          ]
+        ]
+      ]
+    }
+  }
+}
