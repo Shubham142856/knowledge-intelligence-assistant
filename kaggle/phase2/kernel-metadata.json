@@ -1,0 +1,13 @@
+{
+  "id": "shubhamraikwar142/kia-phase-2-selective-memory",
+  "title": "KIA Phase 2 Selective Memory",
+  "code_file": "KIA_Phase2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
