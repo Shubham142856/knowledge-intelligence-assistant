@@ -100,8 +100,8 @@ def verified(manifest, scope, day):
 def prepare():
     from huggingface_hub import hf_hub_download
     repo = 'sentence-transformers/all-MiniLM-L6-v2'
-    model = Path(hf_hub_download(repo, 'onnx/model.onnx'))
-    revision = model.parent.parent.name
+    revision = '1110a243fdf4706b3f48f1d95db1a4f5529b4d41'
+    hf_hub_download(repo, 'onnx/model.onnx', revision=revision)
     hf_hub_download(repo, 'tokenizer.json', revision=revision)
     print('Cached MiniLM', revision)
     return revision
@@ -153,7 +153,7 @@ class Search:
         if encoder:
             self.emb = encoder([p.text for p in self.docs])
 
-    def rank(self, query, method='hybrid'):
+    def rank(self, query, method='semantic'):
         if not terms(query):
             return []
         n = len(self.docs)
@@ -182,7 +182,7 @@ def main():
     p.add_argument('pdf', nargs='*', type=Path)
     p.add_argument('--prepare', action='store_true')
     p.add_argument('--manifest', type=Path)
-    p.add_argument('--method', choices=['hybrid','semantic','lexical'], default='hybrid')
+    p.add_argument('--method', choices=['hybrid','semantic','lexical'], default='semantic')
     p.add_argument('--query')
     a = p.parse_args()
     if a.prepare:
