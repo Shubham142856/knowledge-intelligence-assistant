@@ -56,10 +56,18 @@ def fixture(folder):
     return manifest
 
 
-def benchmark(manifest, encoder):
+def benchmark(manifest, encoder, raw=False):
     from questions import TEST
     docs, held = verified(manifest,Scope('demo',frozenset({'public'})),date(2026,5,1))
     assert len(docs)==8 and not held
+    if raw:
+        from followup import PANEL
+        from pdf_search import passages
+        from dataclasses import replace
+        page_keys = {(d.source, d.page): d.key for d in docs}
+        docs = [replace(p, key=page_keys[p.source,p.page])
+                for f in sorted(manifest.parent.glob('notice-*.pdf')) for p in passages(f)]
+        TEST = PANEL
     engine = Search(docs,encoder)
     keys = dict(application_fee='application',apply_by='deadline',pay_by='payment')
     results = {}
@@ -87,6 +95,8 @@ if __name__=='__main__':
     path = fixture('fictional-campus')
     if '--benchmark' in sys.argv:
         revision = prepare()
-        report = dict(revision=revision,methods=benchmark(path,Encoder(revision)))
+        encoder = Encoder(revision)
+        report = dict(revision=revision,methods=benchmark(path,encoder),
+                      raw_followup=benchmark(path,encoder,raw=True))
         Path('benchmark.json').write_text(json.dumps(report,indent=2))
         print('REPORT', json.dumps(report))
