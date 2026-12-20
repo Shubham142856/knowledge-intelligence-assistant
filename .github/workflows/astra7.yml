@@ -1,0 +1,36 @@
+name: ASTRA 7 replay
+on:
+  push:
+    branches: [codex/astra-7-research]
+    paths: ['ASTRA7/*.py','ASTRA7/*.ipynb','.github/workflows/astra7.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: ASTRA7
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m unittest -v test_pilot
+      - run: python pilot.py output
+      - run: |
+          python - <<'PY'
+          import json, pathlib
+          nb = json.load(open("Recall.ipynb"))
+          assert nb["cells"][1]["source"] == pathlib.Path("pilot.py").read_text().split("if __name__")[0]
+          for cell in nb["cells"][1:]:
+              exec(cell["source"])
+          assert comparison(rows) == json.load(open("output/report.json"))["comparison"]
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-recall
+          path: ASTRA7/output/
