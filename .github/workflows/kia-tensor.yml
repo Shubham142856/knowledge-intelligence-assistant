@@ -26,3 +26,4 @@ jobs:
           for cell in nb["cells"][1:]:
               exec(cell["source"])
           PY
+          python replicate.py
