@@ -1,0 +1,263 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 14:19:33) [GCC 15.2.0]",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "gaps": [
+    0,
+    4,
+    8,
+    16
+  ],
+  "width": 8,
+  "source": "c6e70dc2d9bbd39259997140af9b8a87736f32a06b5fe5dbb136fd718e6533af",
+  "methods": {
+    "last": {
+      "0": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 2859
+      },
+      "4": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 4348.5
+      },
+      "8": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 5700.5
+      },
+      "16": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 8314.5
+      }
+    },
+    "fifo": {
+      "0": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 2901.5
+      },
+      "4": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 4686
+      },
+      "8": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 6520.5
+      },
+      "16": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 9449.5
+      }
+    },
+    "delta": {
+      "0": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 768,
+        "pairs": 192,
+        "median_ns": 27495.5
+      },
+      "4": {
+        "both": 128,
+        "stale": 28,
+        "abstain": 0,
+        "updates": 2304,
+        "pairs": 192,
+        "median_ns": 64286.5
+      },
+      "8": {
+        "both": 62,
+        "stale": 61,
+        "abstain": 0,
+        "updates": 3840,
+        "pairs": 192,
+        "median_ns": 100710.5
+      },
+      "16": {
+        "both": 11,
+        "stale": 93,
+        "abstain": 0,
+        "updates": 6912,
+        "pairs": 192,
+        "median_ns": 174706
+      }
+    },
+    "hybrid": {
+      "0": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 768,
+        "pairs": 192,
+        "median_ns": 21490
+      },
+      "4": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 2304,
+        "pairs": 192,
+        "median_ns": 59265.5
+      },
+      "8": {
+        "both": 62,
+        "stale": 61,
+        "abstain": 0,
+        "updates": 3840,
+        "pairs": 192,
+        "median_ns": 104198.5
+      },
+      "16": {
+        "both": 11,
+        "stale": 93,
+        "abstain": 0,
+        "updates": 6912,
+        "pairs": 192,
+        "median_ns": 181271.5
+      }
+    },
+    "no_write": {
+      "0": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 2444
+      },
+      "4": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 3079.5
+      },
+      "8": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 3668
+      },
+      "16": {
+        "both": 0,
+        "stale": 0,
+        "abstain": 384,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 4875
+      }
+    },
+    "ungated": {
+      "0": {
+        "both": 0,
+        "stale": 384,
+        "abstain": 0,
+        "updates": 1152,
+        "pairs": 192,
+        "median_ns": 36365.5
+      },
+      "4": {
+        "both": 0,
+        "stale": 346,
+        "abstain": 0,
+        "updates": 2688,
+        "pairs": 192,
+        "median_ns": 72918.5
+      },
+      "8": {
+        "both": 1,
+        "stale": 282,
+        "abstain": 0,
+        "updates": 4224,
+        "pairs": 192,
+        "median_ns": 109286.5
+      },
+      "16": {
+        "both": 1,
+        "stale": 228,
+        "abstain": 0,
+        "updates": 7296,
+        "pairs": 192,
+        "median_ns": 183260.5
+      }
+    },
+    "exact": {
+      "0": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 2569
+      },
+      "4": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 3677.5
+      },
+      "8": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 4742.5
+      },
+      "16": {
+        "both": 192,
+        "stale": 0,
+        "abstain": 0,
+        "updates": 0,
+        "pairs": 192,
+        "median_ns": 6775
+      }
+    }
+  },
+  "comparison": {
+    "delta": 0.19010416666666666,
+    "interval": [
+      0.15364583333333334,
+      0.2265625
+    ]
+  }
+}
