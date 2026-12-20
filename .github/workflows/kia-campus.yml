@@ -1,0 +1,24 @@
+name: KIA verified campus
+on:
+  push:
+    branches: [codex/astra71-lab]
+    paths: ['ASTRA71/demo/**','.github/workflows/kia-campus.yml']
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m pip install pypdf==7.4.2 reportlab==4.5.1
+      - run: |
+          cd ASTRA71/demo
+          python -m unittest -v test_campus
+          cd ../../research
+          python -m unittest -v test_guarded test_router test_pdf test_astra
