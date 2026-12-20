@@ -1,0 +1,143 @@
+{
+  "101": {
+    "0": {
+      "fixed": 128,
+      "short": 128,
+      "mixed": 128,
+      "short_wins": 0,
+      "short_losses": 0,
+      "mixed_wins": 0,
+      "mixed_losses": 0
+    },
+    "4": {
+      "fixed": 87,
+      "short": 88,
+      "mixed": 82,
+      "short_wins": 5,
+      "short_losses": 4,
+      "mixed_wins": 10,
+      "mixed_losses": 15
+    },
+    "8": {
+      "fixed": 39,
+      "short": 35,
+      "mixed": 43,
+      "short_wins": 7,
+      "short_losses": 11,
+      "mixed_wins": 7,
+      "mixed_losses": 3
+    },
+    "16": {
+      "fixed": 15,
+      "short": 5,
+      "mixed": 20,
+      "short_wins": 3,
+      "short_losses": 13,
+      "mixed_wins": 8,
+      "mixed_losses": 3
+    },
+    "32": {
+      "fixed": 6,
+      "short": 2,
+      "mixed": 10,
+      "short_wins": 1,
+      "short_losses": 5,
+      "mixed_wins": 5,
+      "mixed_losses": 1
+    }
+  },
+  "102": {
+    "0": {
+      "fixed": 128,
+      "short": 128,
+      "mixed": 128,
+      "short_wins": 0,
+      "short_losses": 0,
+      "mixed_wins": 0,
+      "mixed_losses": 0
+    },
+    "4": {
+      "fixed": 85,
+      "short": 90,
+      "mixed": 80,
+      "short_wins": 6,
+      "short_losses": 1,
+      "mixed_wins": 7,
+      "mixed_losses": 12
+    },
+    "8": {
+      "fixed": 41,
+      "short": 33,
+      "mixed": 47,
+      "short_wins": 7,
+      "short_losses": 15,
+      "mixed_wins": 12,
+      "mixed_losses": 6
+    },
+    "16": {
+      "fixed": 16,
+      "short": 8,
+      "mixed": 23,
+      "short_wins": 1,
+      "short_losses": 9,
+      "mixed_wins": 9,
+      "mixed_losses": 2
+    },
+    "32": {
+      "fixed": 5,
+      "short": 4,
+      "mixed": 7,
+      "short_wins": 4,
+      "short_losses": 5,
+      "mixed_wins": 3,
+      "mixed_losses": 1
+    }
+  },
+  "103": {
+    "0": {
+      "fixed": 128,
+      "short": 128,
+      "mixed": 128,
+      "short_wins": 0,
+      "short_losses": 0,
+      "mixed_wins": 0,
+      "mixed_losses": 0
+    },
+    "4": {
+      "fixed": 86,
+      "short": 91,
+      "mixed": 79,
+      "short_wins": 11,
+      "short_losses": 6,
+      "mixed_wins": 8,
+      "mixed_losses": 15
+    },
+    "8": {
+      "fixed": 57,
+      "short": 39,
+      "mixed": 55,
+      "short_wins": 4,
+      "short_losses": 22,
+      "mixed_wins": 6,
+      "mixed_losses": 8
+    },
+    "16": {
+      "fixed": 11,
+      "short": 6,
+      "mixed": 18,
+      "short_wins": 3,
+      "short_losses": 8,
+      "mixed_wins": 12,
+      "mixed_losses": 5
+    },
+    "32": {
+      "fixed": 4,
+      "short": 5,
+      "mixed": 2,
+      "short_wins": 4,
+      "short_losses": 3,
+      "mixed_wins": 2,
+      "mixed_losses": 4
+    }
+  }
+}
