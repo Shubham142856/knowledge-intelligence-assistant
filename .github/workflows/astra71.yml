@@ -1,0 +1,45 @@
+name: ASTRA 7.1 reference lab
+on:
+  push:
+    branches: [codex/astra71-lab]
+    paths: ['ASTRA71/lab/*.py', '.github/workflows/astra71.yml']
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: ASTRA71/lab
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m unittest -v test_lab
+      - run: |
+          cd ../../ASTRA7
+          python -m unittest -v test_pilot
+          python pilot.py check > /dev/null
+          python - <<'PY'
+          import json
+          def scores(path):
+              d = json.load(open(path))
+              for method in d["methods"].values():
+                  for gap in method.values():
+                      gap.pop("median_ns")
+              return d["methods"], d["comparison"]
+          assert scores("check/report.json") == scores("results/reference.json")
+          PY
+      - run: |
+          python replay.py tiny
+          python replay.py sparse --panel sparse --n 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: astra71-diagnostics
+          path: |
+            ASTRA71/lab/tiny/
+            ASTRA71/lab/sparse/
