@@ -1,0 +1,365 @@
+{
+  "cpu_run": 50605552060,
+  "panels": [
+    {
+      "plan": {
+        "panel": "tiny",
+        "n": 4,
+        "width": 4,
+        "gaps": [
+          0,
+          16
+        ],
+        "cycles": [
+          1,
+          8
+        ],
+        "seeds": [
+          201
+        ],
+        "features": [
+          701,
+          702
+        ]
+      },
+      "python": "3.13.18 (main, Oct 26 2026, 14:19:33) [GCC 15.2.0]",
+      "digests": {
+        "memory.py": "9fd0d68285b1965dac9e71c1df6d0140ac640cc99bcc0fb840a239a57c8b9f0a",
+        "replay.py": "929c9d42d3e98ee9f0fb368a5960436fdba88a1d9f99c6809d25935dae304e98",
+        "study.json": "7bd752bac11caf2933d4d006fc8f9db5517f840459fbc56318ba0498ad850cd6"
+      },
+      "scores": {
+        "cache_only": {
+          "pairs": 32,
+          "peak_bytes": 50,
+          "both": 16,
+          "covered": 32,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "cached_diff": {
+          "pairs": 32,
+          "peak_bytes": 306,
+          "both": 16,
+          "covered": 58,
+          "stale": 4,
+          "before": 4,
+          "probes": 9,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "damage_defer": {
+          "pairs": 32,
+          "peak_bytes": 578,
+          "both": 16,
+          "covered": 40,
+          "stale": 2,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "dense": {
+          "pairs": 32,
+          "peak_bytes": 12,
+          "both": 32,
+          "covered": 64,
+          "stale": 0,
+          "before": 32,
+          "probes": 64,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "dual_trace": {
+          "pairs": 32,
+          "peak_bytes": 566,
+          "both": 16,
+          "covered": 58,
+          "stale": 4,
+          "before": 2,
+          "probes": 8,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "fifo": {
+          "pairs": 32,
+          "peak_bytes": 50,
+          "both": 16,
+          "covered": 32,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "lru": {
+          "pairs": 32,
+          "peak_bytes": 50,
+          "both": 16,
+          "covered": 32,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "plain_delta": {
+          "pairs": 32,
+          "peak_bytes": 306,
+          "both": 16,
+          "covered": 58,
+          "stale": 4,
+          "before": 4,
+          "probes": 10,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "protected_direction": {
+          "pairs": 32,
+          "peak_bytes": 306,
+          "both": 16,
+          "covered": 52,
+          "stale": 0,
+          "before": 1,
+          "probes": 7,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "random_defer": {
+          "pairs": 32,
+          "peak_bytes": 578,
+          "both": 16,
+          "covered": 44,
+          "stale": 2,
+          "before": 5,
+          "probes": 3,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "sparse": {
+          "pairs": 32,
+          "peak_bytes": 96,
+          "both": 32,
+          "covered": 64,
+          "stale": 0,
+          "before": 32,
+          "probes": 64,
+          "unknown_trials": 0,
+          "unknown_accept": 0,
+          "leaks": 0
+        }
+      },
+      "paired": {
+        "candidate": "damage_defer",
+        "control": "dual_trace",
+        "difference": 0,
+        "interval": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "plan": {
+        "panel": "sparse",
+        "n": 1,
+        "width": 4,
+        "gaps": [
+          0,
+          16
+        ],
+        "cycles": [
+          1,
+          8
+        ],
+        "seeds": [
+          201
+        ],
+        "features": [
+          701,
+          702
+        ]
+      },
+      "python": "3.13.18 (main, Oct 26 2026, 14:19:33) [GCC 15.2.0]",
+      "digests": {
+        "memory.py": "9fd0d68285b1965dac9e71c1df6d0140ac640cc99bcc0fb840a239a57c8b9f0a",
+        "replay.py": "929c9d42d3e98ee9f0fb368a5960436fdba88a1d9f99c6809d25935dae304e98",
+        "study.json": "7bd752bac11caf2933d4d006fc8f9db5517f840459fbc56318ba0498ad850cd6"
+      },
+      "scores": {
+        "cache_only": {
+          "pairs": 8,
+          "peak_bytes": 50,
+          "both": 4,
+          "covered": 8,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 16,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "cached_diff": {
+          "pairs": 8,
+          "peak_bytes": 1074,
+          "both": 4,
+          "covered": 14,
+          "stale": 0,
+          "before": 0,
+          "probes": 2,
+          "unknown_trials": 16,
+          "unknown_accept": 13,
+          "leaks": 0
+        },
+        "damage_defer": {
+          "pairs": 8,
+          "peak_bytes": 2114,
+          "both": 4,
+          "covered": 12,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 16,
+          "unknown_accept": 4,
+          "leaks": 0
+        },
+        "dense": {
+          "pairs": 8,
+          "peak_bytes": 40960,
+          "both": 8,
+          "covered": 16,
+          "stale": 0,
+          "before": 8,
+          "probes": 16,
+          "unknown_trials": 16,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "dual_trace": {
+          "pairs": 8,
+          "peak_bytes": 2100,
+          "both": 4,
+          "covered": 14,
+          "stale": 0,
+          "before": 0,
+          "probes": 2,
+          "unknown_trials": 16,
+          "unknown_accept": 12,
+          "leaks": 0
+        },
+        "fifo": {
+          "pairs": 8,
+          "peak_bytes": 50,
+          "both": 4,
+          "covered": 8,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 16,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "lru": {
+          "pairs": 8,
+          "peak_bytes": 50,
+          "both": 4,
+          "covered": 8,
+          "stale": 0,
+          "before": 0,
+          "probes": 0,
+          "unknown_trials": 16,
+          "unknown_accept": 0,
+          "leaks": 0
+        },
+        "plain_delta": {
+          "pairs": 8,
+          "peak_bytes": 1074,
+          "both": 4,
+          "covered": 14,
+          "stale": 0,
+          "before": 0,
+          "probes": 2,
+          "unknown_trials": 16,
+          "unknown_accept": 13,
+          "leaks": 0
+        },
+        "protected_direction": {
+          "pairs": 8,
+          "peak_bytes": 1074,
+          "both": 4,
+          "covered": 14,
+          "stale": 0,
+          "before": 1,
+          "probes": 0,
+          "unknown_trials": 16,
+          "unknown_accept": 5,
+          "leaks": 0
+        },
+        "random_defer": {
+          "pairs": 8,
+          "peak_bytes": 2114,
+          "both": 4,
+          "covered": 12,
+          "stale": 0,
+          "before": 1,
+          "probes": 0,
+          "unknown_trials": 16,
+          "unknown_accept": 8,
+          "leaks": 0
+        },
+        "sparse": {
+          "pairs": 8,
+          "peak_bytes": 1536,
+          "both": 8,
+          "covered": 16,
+          "stale": 0,
+          "before": 8,
+          "probes": 16,
+          "unknown_trials": 16,
+          "unknown_accept": 0,
+          "leaks": 0
+        }
+      },
+      "paired": {
+        "candidate": "damage_defer",
+        "control": "dual_trace",
+        "difference": 0,
+        "interval": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "torch_run": 50605663123,
+  "torch": {
+    "torch": "2.6.0+cpu",
+    "device": "cpu",
+    "steps": 40,
+    "params": 166,
+    "first_loss": 0.8729439377784729,
+    "last_loss": 0.32786843180656433,
+    "pairs_per_gap": 128,
+    "fixed_0": 128,
+    "learned_0": 128,
+    "fixed_4": 91,
+    "learned_4": 100,
+    "fixed_8": 46,
+    "learned_8": 36,
+    "fixed_16": 24,
+    "learned_16": 13
+  }
+}
