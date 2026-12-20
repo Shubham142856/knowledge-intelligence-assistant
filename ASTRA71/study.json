@@ -1,0 +1,125 @@
+{
+  "schema": "kia.study/1",
+  "status": "draft-design-only",
+  "reference": "97bff6bc7a8ddf66b632e517608d78bbed9a953c",
+  "seeds": {
+    "train": [
+      101,
+      102,
+      103
+    ],
+    "dev": [
+      201,
+      202
+    ],
+    "test": [
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "features": [
+      701,
+      702,
+      703
+    ],
+    "bootstrap": 9001
+  },
+  "panels": {
+    "tiny": {
+      "key_space": 32,
+      "active": 32,
+      "classes": 4
+    },
+    "sparse": {
+      "key_space": 65536,
+      "active": 512,
+      "classes": 16
+    }
+  },
+  "gaps": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dev": [
+      0,
+      4,
+      12
+    ],
+    "test": [
+      0,
+      4,
+      8,
+      16,
+      64
+    ]
+  },
+  "cycles": [
+    0,
+    1,
+    8,
+    32
+  ],
+  "families_per_test_cell": 32,
+  "state_bytes": [
+    256,
+    1024,
+    4096
+  ],
+  "controls": [
+    "packed_exact",
+    "lru",
+    "fifo",
+    "plain_delta",
+    "cache_only",
+    "random_defer",
+    "protected_direction",
+    "cached_diff",
+    "dual_trace",
+    "damage_defer"
+  ],
+  "trace": {
+    "width": 16,
+    "cache_entries": 8,
+    "protected_keys": 4,
+    "ridge": 0.1,
+    "fast": {
+      "eta": 1,
+      "beta": 0,
+      "alpha": 0
+    },
+    "slow": {
+      "eta": 0.2,
+      "beta": 0.5,
+      "alpha": 0.001
+    },
+    "mix": 0.75,
+    "damage_grid": [
+      0,
+      0.01,
+      0.1,
+      1
+    ]
+  },
+  "primary": {
+    "panel": "sparse",
+    "bytes": 4096,
+    "gaps": [
+      16,
+      64
+    ],
+    "cycles": [
+      8,
+      32
+    ],
+    "minimum_gain": 0.05,
+    "minimum_known_coverage": 0.9,
+    "bootstrap_draws": 5000,
+    "max_unknown_acceptance": 0.01
+  }
+}
